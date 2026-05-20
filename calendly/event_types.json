@@ -1,0 +1,22 @@
+{
+  "consultation": {
+    "duration": 30,
+    "start": "10:00",
+    "end": "17:00"
+  },
+  "follow_up": {
+    "duration": 15,
+    "start": "09:00",
+    "end": "13:00"
+  },
+  "specialist_consultation": {
+    "duration": 60,
+    "start": "11:00",
+    "end": "16:00"
+  },
+  "physical_examination": {
+    "duration": 45,
+    "start": "10:00",
+    "end": "15:00"
+  }
+}

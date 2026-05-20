@@ -1,0 +1,13 @@
+.env
+.venv
+__pycache__/
+.db
+*.pyc
+*.pyo
+*.pyd
+*.log
+*.sqlite3
+*.db
+*.bak
+*.db-shm
+*.db-wal
